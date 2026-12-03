@@ -1,0 +1,31 @@
+.DS_Store
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+
+# React Native / Expo
+.expo/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# iOS
+ios/Pods/
+ios/build/
+xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# Android
+android/build/
+android/.gradle/
+android/app/build/
+*.keystore
+local.properties
